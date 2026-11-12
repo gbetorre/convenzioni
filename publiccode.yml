@@ -24,7 +24,7 @@ description:
     longDescription: |
       ## Presentazione
       
-      Il software gestionale delle convenzioni (COL-GECO, ovvero Convenzioni On Line-Gestione Convenzioni) 
+      Il software gestionale delle convenzioni (`COL-GECO`, ovvero Convenzioni On Line-Gestione Convenzioni) 
       è un software modulare che nasce dall’esigenza, interna alla Pubblica Amministrazione, di tracciare 
       accordi e convenzioni intercorrenti tra soggetti esterni e la PA stessa, 
       sia allo scopo di redigere un registro organizzato e sempre aggiornato, 
@@ -43,7 +43,7 @@ description:
       esistenti, già utilizzavano tipicamente, oltre a calendari e applicazioni, 
       anche le cartelle Excel.
       
-      Tuttavia, un software come COL-GECO rappresenta invece un hub unico in cui, 
+      Tuttavia, un software come `COL-GECO` rappresenta invece un hub unico in cui, 
       una volta inserite le informazioni relative alle convenzioni, 
       tutto il workflow procede di conseguenza e senza necessità di ulteriore 
       intervento da parte degli operatori, che ricevono progressivamente
@@ -75,7 +75,7 @@ description:
 
       ## Riuso 
 
-      Il software COL-GECO è sviluppato in Open Source e ciò permette a 
+      Il software `COL-GECO` è sviluppato in Open Source e ciò permette a 
       chiunque sia interessato di poterne usufruire a volontà e godere anche 
       degli aggiornamenti futuri, se piace.
       
@@ -93,14 +93,14 @@ description:
       o della amministrazione in generale potrebbero non essere trattati 
       in conformità con le normative europee.
 
-      Il software COL-GECO offre invece, da questo punto di vista, una tutela 
+      Il software `COL-GECO` offre invece, da questo punto di vista, una tutela 
       aggiuntiva, perché è pensato per essere installato in locale, senza
       inviare quindi dati in cloud.
 
       
       ## Conclusioni
       
-      Il software COL-GECO può essere scaricato e provato senza impegno alcuno 
+      Il software `COL-GECO` può essere scaricato e provato senza impegno alcuno 
       e se ne può creare un’istanza al fine di verificare se l’interfaccia 
       e le funzionalità sono in linea con quanto richiesto e con quanto 
       ci si aspetta ai fini della gestione ottimale delle convenzioni 
@@ -137,7 +137,7 @@ maintenance:
       email: gianroberto.torre@gmail.com
       phone: "+390458028506"
       affiliation: Università degli Studi di Verona
-    - name: Linda Maria Frigo
+    - name: Linda Frigo
       email: lindamaria.frigo@univr.it
       phone: "+390458028739"
       affiliation: Università degli Studi di Verona 
