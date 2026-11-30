@@ -4,7 +4,7 @@ url: https://github.com/gbetorre/convenzioni/
 landingURL: https://gbetorre.github.io/convenzioni/
 softwareVersion: '0.5.7'
 releaseDate: '2026-03-11'
-logo: https://github.com/gbetorre/convenzioni/blob/main/col/src/main/webapp/assets/images/black-logo.png
+logo: https://raw.githubusercontent.com/gbetorre/convenzioni/main/col/src/main/webapp/assets/images/screenshot/gecko.jpg
 platforms:
   - web
 categories:
@@ -122,7 +122,10 @@ description:
       - 'Possibilità di effettuare ricerche avanzate'
       - 'Paginazione dei risultati'
     screenshots:
-      - 'https://gbetorre.github.io/convenzioni/index.html'
+      - 'https://raw.githubusercontent.com/gbetorre/convenzioni/main/col/src/main/webapp/assets/images/screenshot/landing0.13.png'
+      - 'https://raw.githubusercontent.com/gbetorre/convenzioni/main/col/src/main/webapp/assets/images/screenshot/landing0.27.png'
+      - 'https://raw.githubusercontent.com/gbetorre/convenzioni/main/col/src/main/webapp/assets/images/screenshot/landing0.41.png'
+      - 'https://raw.githubusercontent.com/gbetorre/convenzioni/main/col/src/main/webapp/assets/images/screenshot/form-login.png'
 
 legal:
   license: GPL-3.0-or-later
