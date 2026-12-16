@@ -124,6 +124,29 @@ Il software è un'applicazione Java three-tier
 
 **_Fig.4 - Modello fisico_**
 
+## Sicurezza
+
+Per mostrare un indice sintetico di sicurezza, utile anche a fini di audit o compliance NIS 2, lo strumento di elezione - cioè il migliore e più autorevole - nel caso del software `COL-GeCo` è OpenSSF Scorecard (progetto della Linux Foundation / Google).
+
+Questo tool analizza automaticamente il repository dei sorgenti del software su circa 18 criteri (tra cui la presenza di SECURITY.md, l'uso di Dependabot, la protezione dei branch e le vulnerabilità note) e assegna un voto da 0 a 10.
+
+Di seguito il punteggio ottenuto dal repository del software `COL-GeCo`:
+
+[![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/gbetorre/convenzioni?label=openssf+scorecard&style=flat)](https://img.shields.io/ossf-scorecard/github.com/gbetorre/convenzioni?label=openssf+scorecard&style=flat)
+
+Cosa significa questo?
+
+All'attivazione della compliance NIS 2, il presente repository ha realizzato un punteggio di 6.0/10.
+
+Punteggi di 6.0 su 10 sono un ottimo risultato di partenza, nettamente sopra la media dei repository open source su GitHub (che in genere si ferma intorno a 4.0–4.5).
+
+Questa valutazione dipende dal fatto che il repository:
+
+* Ha già superato i controlli "High/Critical" di base: esso ha un SECURITY.md attivo, Dependabot configurato e attivo, nessun file binario sospetto nel repo e nessuna vulnerabilità critica aperta.
+* Alcuni valori sono di default bassi ma possono essere incrementati con semplici accorgimenti (p.es. evitare di fare il push diretto sul maintrunk e approvare modifiche solo tramite Pull Request).
+
+Di seguito [il dettaglio della "pagella" che Scorecard ha assegnato al repository del software `COL-GeCo`](https://scorecard.dev/viewer/?uri=github.com/gbetorre/convenzioni&sort_by=check-score&sort_direction=desc)
+
 # Roadmap
 
 Tre delle funzioni attualmente implementate nel software <code>COL-GeCo</code>, ovvero:
