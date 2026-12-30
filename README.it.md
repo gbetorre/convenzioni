@@ -138,8 +138,7 @@ Cosa significa questo?
 
 All'attivazione della compliance NIS 2, il presente repository ha realizzato un punteggio di 6.0/10.
 
-Punteggi di 6.0 su 10 sono un ottimo risultato di partenza, nettamente sopra la media dei repository open source su GitHub (che in genere si ferma intorno a 4.0–4.5).
-
+Punteggi attorno a 6.0 su 10 sono un ottimo risultato di partenza.
 Questa valutazione dipende dal fatto che il repository:
 
 * Ha già superato i controlli "High/Critical" di base: esso ha un SECURITY.md attivo, Dependabot configurato e attivo, nessun file binario sospetto nel repo e nessuna vulnerabilità critica aperta.
