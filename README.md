@@ -71,7 +71,7 @@ The software is not ready yet: please, let me cook.
 
 When will be ready, I will release, package or tag
 
-# E-R
+## E-R
 
 ![Entity-Relationships diagram](SQL/SchemaER.png)
 
@@ -82,6 +82,28 @@ When will be ready, I will release, package or tag
 ![Physical design](SQL/ModelloFisico.png)
 
 **_Fig.4 - Physical model_**
+
+## Security
+
+To provide a summary security score—which is also useful for audit or NIS 2 compliance purposes—the tool of choice (i.e., the best and most authoritative one) for the COL-GeCo software is the OpenSSF Scorecard (a Linux Foundation/Google project).
+
+This tool automatically analyzes the software’s source code repository against approximately 18 criteria (including the presence of SECURITY.md, the use of Dependabot, branch protection, and known vulnerabilities) and assigns a score from 0 to 10.
+
+Below is the score obtained by the `COL-GeCo` software repository:
+
+[![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/gbetorre/convenzioni?label=openssf+scorecard&style=flat)](https://img.shields.io/ossf-scorecard/github.com/gbetorre/convenzioni?label=openssf+scorecard&style=flat)
+
+What does that mean?
+
+Upon activation of NIS 2 compliance, this repository achieved a score of 6.0 out of 10.
+
+A score of 6.0 out of 10 is an excellent starting point.
+This assessment is based on the fact that the repository:
+
+* It has already passed the basic “High/Critical” checks: it has an active SECURITY.md file, Dependabot is configured and active, there are no suspicious binary files in the repo, and there are no open critical vulnerabilities.
+* Some values are set low by default but can be increased with simple measures (e.g., avoid pushing directly to the main trunk and approve changes only via Pull Requests).
+
+Below are [the details of the “report card” that Scorecard assigned to the `COL-GeCo` software repository](https://scorecard.dev/viewer/?uri=github.com/gbetorre/convenzioni&sort_by=check-score&sort_direction=desc)
 
 # History
 
